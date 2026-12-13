@@ -3,46 +3,52 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=arelaxedscholar&label=Profile%20views&color=0e75b6&style=flat" alt="arelaxedscholar" /> </p>
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=arelaxedscholar" alt="arelaxedscholar" /></a> </p>
+I build formally verified systems in Rust, from agent harnesses and quantitative finance to power engineering. My work sits at the intersection of formal methods, high performance Rust, and practical ML, with a NixOS setup keeping the whole thing reproducible.
 
-- 🔭 I’m currently working on [Aegis my End-to-End Trading Framework](https://github.com/ARelaxedScholar/Aegis)
-
-- 🌱 I’m currently learning **Burn.rs, Axum and Reinforcement Learning**
-
-- 👯 I’m looking to collaborate on [Burn.rs](https://github.com/tracel-ai/burn)
-
-- 🤝 I’m looking for help with [Uriel : My Ideal Knowledge Management System](https://github.com/ARelaxedScholar/Uriel)
-
+- 🔭 I'm currently building [Morpheus](https://github.com/ARelaxedScholar/morpheus), a Pareto-optimal, terminal-first agent harness, and [Edelweiss](https://github.com/ARelaxedScholar/edelweiss), a fail-closed Verus verification gate for AI-generated Rust.
+- 🌱 I'm currently learning **formal verification with Verus and Dafny**, alongside high-performance Rust and reproducible Nix systems.
+- 👯 I'm looking to collaborate on **formally verified systems, agent orchestration, and quantitative Rust**.
 - 📝 I regularly write articles on [https://a-relaxed-universe.vercel.app/](https://a-relaxed-universe.vercel.app/)
-
 - 💬 Ask me about **language learning, anime, programming**
-
 - 📫 How to reach me **angemmanuel.kouakou@gmail.com**
-
 - ⚡ Fun fact **I can do the front splits**
 
 <h3 align="left">Connect with me:</h3>
-  <ul>
-<li>
-Linkedin: https://ca.linkedin.com/in/angemmanuel-kouakou
-</li>
-  <li>
-Instagram: https://www.instagram.com/ironbornangemmanuel/
-</li>
-  <li>
-Discord: orosei
-</li>
- </ul>
+<ul>
+  <li>LinkedIn: https://ca.linkedin.com/in/angemmanuel-kouakou</li>
+  <li>Instagram: https://www.instagram.com/ironbornangemmanuel/</li>
+  <li>Discord: orosei</li>
+</ul>
 
+<h3 align="left">Current Projects:</h3>
 
-<p align="left">
-</p>
+**Verified Agent Harnesses & Formal Methods**
+- **[morpheus](https://github.com/ARelaxedScholar/morpheus)** - Pareto-optimal, terminal-first control plane for coding agent harnesses, built on a Verus + Edelweiss verified core.
+- **[edelweiss](https://github.com/ARelaxedScholar/edelweiss)** - Fail-closed, self-verifying formal verification gate for AI-generated Rust.
+- **[Orichalcum](https://github.com/ARelaxedScholar/Orichalcum)** - Type-safe, composable agent orchestration framework in Rust, inspired by PocketFlow.
+
+**Formally Verified Algorithms & Engineering / Quant Rust**
+- **[fenwick-mmd](https://github.com/ARelaxedScholar/fenwick-mmd)** - Sub-quadratic, minimax-optimal kernel two-sample testing with compressed Fenwick trees (Rust + Python, Dafny 4).
+- **[komlos-split](https://github.com/ARelaxedScholar/komlos-split)** - Dafny-verified Komlos discrepancy rounding via the Guo-Fang-Lu spectral-potential walk and Gram-Schmidt Walk.
+- **[cheby-xva](https://github.com/ARelaxedScholar/cheby-xva)** - Certified Chebyshev, Smolyak, and TT-Cross acceleration for XVA and counterparty credit exposure (Dafny 4).
+- **[funnel-map](https://github.com/ARelaxedScholar/funnel-map)** - Dafny-verified Funnel Hashing, a high-density open-addressing hash map with no key reordering.
+- **[cyclic-thermal](https://github.com/ARelaxedScholar/cyclic-thermal)** - Formally certified IEC 60853 cyclic and transient thermal bounds for buried power cables under soil uncertainty.
+- **[ductbank-opt](https://github.com/ARelaxedScholar/ductbank-opt)** - Formally verified branch-and-bound Neher-McGrath / IEC 60287 underground duct-bank and ampacity optimizer.
+
+**Hardware & Infrastructure**
+- **[jericho-falls](https://github.com/ARelaxedScholar/jericho-falls)** - Unofficial lightweight, open-source companion and parametric EQ for Moondrop wireless earbuds.
+- **[nixos-config](https://github.com/ARelaxedScholar/nixos-config)** - My NixOS configuration, the glue that keeps my machines reproducible.
 
 <h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" alt="rust" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+<p align="left"> <a href="https://www.rust-lang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" alt="rust" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://nixos.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nixos/nixos-original.svg" alt="nixos" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bash/bash-original.svg" alt="bash" width="40" height="40"/> </a> </p>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arelaxedscholar&show_icons=true&locale=en&layout=compact&exclude_repo=a-relaxed-universe,A-Simpler-One-Piece-Classifier,FirstJupyterNotebook" alt="arelaxedscholar" /></p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Verus-formal%20verification-6E4AFF?style=flat" alt="Verus" />
+  <img src="https://img.shields.io/badge/Dafny-formal%20verification-23B4A6?style=flat" alt="Dafny" />
+</p>
+
+<p align="left"><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=arelaxedscholar&show_icons=true&locale=en&layout=compact&exclude_repo=a-relaxed-universe,A-Simpler-One-Piece-Classifier,FirstJupyterNotebook" alt="arelaxedscholar" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=arelaxedscholar&show_icons=true&locale=en" alt="arelaxedscholar" /></p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=arelaxedscholar&" alt="arelaxedscholar" /></p>
+<p><img align="center" src="https://streak-stats.demolab.com?user=arelaxedscholar" alt="arelaxedscholar" /></p>
